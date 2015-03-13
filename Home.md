@@ -1,8 +1,8 @@
 # Constructor
 
-[http://wp-constructor.googlecode.com/svn/wiki/screenshot/logotype.png]
+![](http://wp-constructor.googlecode.com/svn/wiki/screenshot/logotype.png)
 
-[http://wordpress.org/extend/themes/constructor Download] | [http://wp-themes.com/constructor/ Preview]
+[Download](http://wordpress.org/extend/themes/constructor) | [Preview](http://wp-themes.com/constructor/)
 
 ## Donate
 
@@ -12,8 +12,7 @@
 * WMR: `R258034622442`
 * Yandex.Money: [41001362542875](https://money.yandex.ru/donate.xml?to=41001362542875)
 
-* [Donate progress](http://donate.hohli.com/) (you can send your name and URL for promote)
-* http://wp-constructor.googlecode.com/svn/wiki/images/donate.png
+[Donate progress](http://donate.hohli.com/) (you can send your name and URL for promote)
 
 ## Review
 
