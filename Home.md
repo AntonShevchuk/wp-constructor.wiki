@@ -45,35 +45,35 @@ For Wordpress version 2.7+
 
 ## Installation
 
-# Upload `constructor` to the `/wp-content/themes/` directory
-# Make a folders `images` and `cache` writable
-# Activate the theme through the 'Themes' menu in Wordpress
+* Upload `constructor` to the `/wp-content/themes/` directory
+* Make a folders `images` and `cache` writable
+* Activate the theme through the 'Themes' menu in Wordpress
 
 ## Using Tile and List Layouts with images
 
-# Open settings page of constructor theme `/wp-admin/themes.php?page=functions.php`
-# Open tab `Layout`
-# Change layout to `tile` or `list`
-# System use post thumbnails
-# If not exists any image - show `constructor/images/noimage.png`
+* Open settings page of constructor theme `/wp-admin/themes.php?page=functions.php`
+* Open tab `Layout`
+* Change layout to `tile` or `list`
+* System use post thumbnails
+* If not exists any image - show `constructor/images/noimage.png`
 
 ## Using Slideshow
 
-# Default slideshow retrieve images and content by AJAX
-# Using posts with thumbnails only
-# Using original image size
+* Default slideshow retrieve images and content by AJAX
+* Using posts with thumbnails only
+* Using original image size
 
 ## Make Theme
 
-# Change current theme (upload images, change position, set layout etc).
-# Go to Save tab, fill all fields and click on save button
+* Change current theme (upload images, change position, set layout etc).
+* Go to Save tab, fill all fields and click on save button
 
 ## Make Images
 
-# Open [http://wp-constructor.googlecode.com/svn/trunk/themes/example/design.psd design.psd] in Photoshop
-# Click on `slice` tool - you can see current slice for example theme
-# Disable visibility for layers group `example`
-# Draw new design (or use some stock images)
-# `Save as` new PSD file
-# `Save for Web&Devices` - click save
-# All images now aviable in folder `images`, default is 12 images
+* Open [http://wp-constructor.googlecode.com/svn/trunk/themes/example/design.psd design.psd] in Photoshop
+* Click on `slice` tool - you can see current slice for example theme
+* Disable visibility for layers group `example`
+* Draw new design (or use some stock images)
+* `Save as` new PSD file
+* `Save for Web&Devices` - click save
+* All images now aviable in folder `images`, default is 12 images
