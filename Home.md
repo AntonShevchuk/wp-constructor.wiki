@@ -10,9 +10,9 @@
 
 * WMZ: `Z454864056905`
 * WMR: `R258034622442`
-* Yandex.Money: [https://money.yandex.ru/donate.xml?to=41001362542875 41001362542875]
+* Yandex.Money: [41001362542875](https://money.yandex.ru/donate.xml?to=41001362542875)
 
-* [http://donate.hohli.com/ Donate progress] (you can send your name and URL for promote)
+* [Donate progress](http://donate.hohli.com/) (you can send your name and URL for promote)
 * http://wp-constructor.googlecode.com/svn/wiki/images/donate.png
 
 ## Review
@@ -70,7 +70,7 @@ For Wordpress version 2.7+
 
 ## Make Images
 
-* Open [http://wp-constructor.googlecode.com/svn/trunk/themes/example/design.psd design.psd] in Photoshop
+* Open example [design.psd](https://github.com/AntonShevchuk/wp-constructor/raw/master/themes/example/design.psd) in Photoshop
 * Click on `slice` tool - you can see current slice for example theme
 * Disable visibility for layers group `example`
 * Draw new design (or use some stock images)
