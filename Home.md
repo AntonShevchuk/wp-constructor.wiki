@@ -2,7 +2,7 @@
 
 ![](http://wp-constructor.googlecode.com/svn/wiki/screenshot/logotype.png)
 
-[Download](http://wordpress.org/extend/themes/constructor) | [Preview](http://wp-themes.com/constructor/)
+[Download](https://wordpress.org/themes/constructor/) | [Preview](https://wordpress.org/themes/constructor/preview/)
 
 ## Donate
 
