@@ -6,12 +6,6 @@
 
 ## Donate
 
-* <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=oksanaromaniuk@gmail.com&lc=US&item_name=Wordpress%20Constructor%20Theme&currency_code=USD"><img src="https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" style="border:0" alt="PayPal - The safer, easier way to pay online!"/></a>
-
-* WMZ: Z454864056905
-* WMR: R258034622442
-* Yandex.Money: [41001362542875](https://money.yandex.ru/donate.xml?to=41001362542875)
-
 [Donate progress](http://donate.hohli.com/) (you can send your name and URL for promote)
 
 ## Review
@@ -75,4 +69,4 @@ For Wordpress version 2.7+
 * Draw new design (or use some stock images)
 * `Save as` new PSD file
 * `Save for Web&Devices` - click save
-* All images now aviable in folder `images`, default is 12 images
+* All images now available in folder `images`, default is 12 images
