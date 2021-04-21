@@ -1,7 +1,5 @@
 # Constructor
 
-![](http://wp-constructor.googlecode.com/svn/wiki/screenshot/logotype.png)
-
 [Download](https://wordpress.org/themes/constructor/) | [Preview](https://wordpress.org/themes/constructor/preview/)
 
 ## Donate
